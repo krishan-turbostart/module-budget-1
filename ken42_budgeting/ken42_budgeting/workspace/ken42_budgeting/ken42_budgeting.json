@@ -1,0 +1,93 @@
+{
+ "charts": [],
+ "content": "[{\"type\": \"header\", \"data\": {\"text\": \"<b>Actions</b>\", \"col\": 12}, \"id\": \"u1UoNEl2Mk\"}, {\"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Add Budget Actuals\", \"col\": 3}, \"id\": \"x8W0gktTvn\"}, {\"type\": \"spacer\", \"data\": {\"col\": 12}, \"id\": \"d9XdVckyRd\"}, {\"type\": \"card\", \"data\": {\"card_name\": \"Budget Documents\", \"col\": 4}, \"id\": \"1cbe8956c7\"}, {\"type\": \"card\", \"data\": {\"card_name\": \"Master Data\", \"col\": 4}, \"id\": \"11eb830dad\"}]",
+ "creation": "2026-01-21 19:16:08.215664",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "hide_custom": 0,
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Ken42 Budgeting",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Budget Documents",
+   "link_count": 0,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Budget Cycle",
+   "link_count": 0,
+   "link_to": "Budget Cycle",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Budget Version",
+   "link_count": 0,
+   "link_to": "Budget Version",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Master Data",
+   "link_count": 0,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Academic Unit",
+   "link_count": 0,
+   "link_to": "Academic Unit",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Budget Line Item",
+   "link_count": 0,
+   "link_to": "Budget Line Item",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-01-21 20:12:44.447867",
+ "modified_by": "Administrator",
+ "module": "Ken42 Budgeting",
+ "name": "Ken42 Budgeting",
+ "number_cards": [],
+ "owner": "Administrator",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 0.0,
+ "shortcuts": [
+  {
+   "color": "Blue",
+   "doc_view": "",
+   "label": "Add Budget Actuals",
+   "link_to": "Budget Actuals",
+   "type": "DocType"
+  }
+ ],
+ "title": "Ken42 Budgeting"
+}
